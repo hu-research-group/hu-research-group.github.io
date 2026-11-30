@@ -10,7 +10,11 @@
     "url": "https://doi.org/10.3390/rs18183086",
     "research_areas": [
       "monitoring"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "4.3",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -24,7 +28,11 @@
     "research_areas": [
       "carbon",
       "monitoring"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "6.6",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -37,7 +45,11 @@
     "url": "https://doi.org/10.1016/j.envpol.2026.128767",
     "research_areas": [
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "7.2",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -50,7 +62,11 @@
     "url": "https://doi.org/10.1016/j.pedsph.2024.11.003",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "7.0",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -64,7 +80,11 @@
     "research_areas": [
       "carbon",
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "7.2",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -77,7 +97,11 @@
     "url": "https://doi.org/10.1007/s00572-026-01291-2",
     "research_areas": [
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "4.0",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -90,7 +114,11 @@
     "url": "https://doi.org/10.1002/saj2.70254",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "2.6",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -103,7 +131,11 @@
     "url": "https://doi.org/10.1016/j.apsoil.2026.107115",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "5.6",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -116,7 +148,11 @@
     "url": "https://doi.org/10.1007/s42773-026-00591-2",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "15.1",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -129,7 +165,11 @@
     "url": "https://doi.org/10.1016/j.resconrec.2026.108868",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "10.4",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -142,7 +182,11 @@
     "url": "https://doi.org/10.1016/j.jhazmat.2025.139558",
     "research_areas": [
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "10.6",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -155,7 +199,11 @@
     "url": "https://doi.org/10.1016/j.pedsph.2023.12.008",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "7.0",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -169,7 +217,11 @@
     "research_areas": [
       "water",
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "9.2",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -183,7 +235,11 @@
     "research_areas": [
       "water",
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "9.2",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -197,7 +253,11 @@
     "research_areas": [
       "water",
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "7.2",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -210,7 +270,11 @@
     "url": "https://doi.org/10.1016/j.biortech.2024.131790",
     "research_areas": [
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "8.2",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -223,7 +287,11 @@
     "url": "https://doi.org/10.1016/j.plaphy.2024.109230",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "6.2",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -237,7 +305,11 @@
     "research_areas": [
       "carbon",
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "9.4",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -250,7 +322,11 @@
     "url": "https://doi.org/10.1016/j.chemosphere.2024.142674",
     "research_areas": [
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "8.1",
+      "year": 2023
+    }
   },
   {
     "type": "journal",
@@ -263,7 +339,11 @@
     "url": "https://doi.org/10.1002/agj2.21571",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "2.5",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -278,7 +358,11 @@
       "wetlands",
       "water",
       "monitoring"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "4.1",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -291,7 +375,11 @@
     "url": "https://doi.org/10.1002/agg2.20496",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "2.1",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -305,7 +393,11 @@
     "research_areas": [
       "water",
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "2.5",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -320,7 +412,11 @@
       "wetlands",
       "water",
       "monitoring"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "4.1",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -333,7 +429,11 @@
     "url": "https://doi.org/10.3390/environments10020019",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "4.3",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -346,7 +446,11 @@
     "url": "https://doi.org/10.1007/s10452-023-10041-x",
     "research_areas": [
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "2.2",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -360,7 +464,11 @@
     "research_areas": [
       "water",
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "10.6",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -373,7 +481,11 @@
     "url": "https://doi.org/10.3390/d14080611",
     "research_areas": [
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "2.3",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -386,7 +498,11 @@
     "url": "https://doi.org/10.1007/s11104-021-05270-8",
     "research_areas": [
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "4.8",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -400,7 +516,11 @@
     "research_areas": [
       "wetlands",
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "3.0",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -413,7 +533,11 @@
     "url": "https://doi.org/10.1038/s41558-021-01059-w",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "26.9",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -426,7 +550,11 @@
     "url": "https://doi.org/10.1016/j.scitotenv.2020.143029",
     "research_areas": [
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "8.0",
+      "year": 2024
+    }
   },
   {
     "type": "journal",
@@ -440,7 +568,11 @@
     "research_areas": [
       "carbon",
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "3.6",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -454,7 +586,11 @@
     "research_areas": [
       "carbon",
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "8.0",
+      "year": 2024
+    }
   },
   {
     "type": "journal",
@@ -468,7 +604,11 @@
     "research_areas": [
       "wetlands",
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "8.0",
+      "year": 2024
+    }
   },
   {
     "type": "journal",
@@ -481,7 +621,11 @@
     "url": "https://doi.org/10.1016/j.scitotenv.2020.140494",
     "research_areas": [
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "8.0",
+      "year": 2024
+    }
   },
   {
     "type": "journal",
@@ -494,7 +638,11 @@
     "url": "https://doi.org/10.1016/j.ecoleng.2017.12.015",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "4.1",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -507,7 +655,11 @@
     "url": "https://doi.org/10.1002/2017JG004010",
     "research_areas": [
       "carbon"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "3.7",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -521,7 +673,11 @@
     "research_areas": [
       "water",
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "6.6",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -535,7 +691,11 @@
     "research_areas": [
       "carbon",
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "2.6",
+      "year": 2025
+    }
   },
   {
     "type": "journal",
@@ -549,7 +709,11 @@
     "research_areas": [
       "carbon",
       "water"
-    ]
+    ],
+    "journal_impact_factor": {
+      "value": "8.0",
+      "year": 2024
+    }
   },
   {
     "type": "journal",
@@ -563,7 +727,8 @@
     "research_areas": [
       "water",
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": null
   },
   {
     "type": "journal",
@@ -576,7 +741,8 @@
     "url": "",
     "research_areas": [
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": null
   },
   {
     "type": "journal",
@@ -589,7 +755,8 @@
     "url": "",
     "research_areas": [
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": null
   },
   {
     "type": "journal",
@@ -602,7 +769,8 @@
     "url": "",
     "research_areas": [
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": null
   },
   {
     "type": "journal",
@@ -615,7 +783,8 @@
     "url": "",
     "research_areas": [
       "wetlands"
-    ]
+    ],
+    "journal_impact_factor": null
   },
   {
     "type": "editorial",
