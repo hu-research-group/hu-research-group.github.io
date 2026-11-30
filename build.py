@@ -84,8 +84,8 @@ field_photos={
   ('nutrient-water-samples', 'Rows of capped glass bottles containing water samples', 2048, 1278),
   ('nutrient-shoreline', 'Two researchers working beside a body of water', 1200, 1600),
   ('nutrient-core', 'Layered wetland soil and water in a clear sampling tube', 1200, 1600),
-  ('nutrient-mesocosms', 'Rows of blue outdoor mesocosms connected to pumps and tubing', 1200, 1600),
-  ('nutrient-columns', 'Six laboratory columns connected to buckets and tubing', 1200, 1600)],
+  ('nutrient-columns', 'Six laboratory columns connected to buckets and tubing', 1200, 1600),
+  ('nutrient-mesocosms', 'Rows of blue outdoor mesocosms connected to pumps and tubing', 1200, 1600)],
  'wetlands':[
   ('wetland-landscape', 'Clouds and marsh vegetation reflected in open water', 2048, 1536),
   ('wetland-sampling', 'Researcher in waders holding a long sampling tube among wetland plants', 1536, 2048),
