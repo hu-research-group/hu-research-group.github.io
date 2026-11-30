@@ -6,12 +6,13 @@
     "title": "Shazneen Chowdhury selected for the FCI Student Scholarship",
     "summary": "Congratulations to Shazneen Chowdhury on being selected for a $2,500 FCI Student Scholarship! The selection committee recognized her interest in interdisciplinary research, scholarship, and collaboration.",
     "category": "Student award",
-    "photo": {
-      "src": "assets/shazneen-fci-fieldwork.webp",
-      "width": 975,
-      "height": 1300,
-      "alt": "Shazneen Chowdhury in waders on a path at a wetland field site"
-    }
+    "embeds": [
+      {
+        "url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7533247617879678976?collapsed=1",
+        "height": 974
+      }
+    ],
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7533247617879678976/"
   },
   {
     "id": "rashedul-wetland-fieldwork",
