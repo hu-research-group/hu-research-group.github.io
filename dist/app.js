@@ -6,7 +6,7 @@ function authorHTML(s){return esc(s).replace(/\bJ\.? Hu\b|\bHu, J\b/g,'<strong>$
 function impactFactor(r) {
   if (r.type !== 'journal') return '';
   const metric = r.journal_impact_factor;
-  if (!metric) return ' · Journal Impact Factor unavailable';
+  if (!metric) return '';
   const year = metric.year < 2025 ? `last reported in ${esc(metric.year)}` : esc(metric.year);
   return ` · Journal Impact Factor ${esc(metric.value)} (${year})`;
 }
