@@ -202,6 +202,10 @@ def awards_for(name):
  return f'<div class="student-awards"><strong>Awards</strong><ul>{entries}</ul></div>'
 def portrait(name,i):
  named_photo = A/f'portrait-{profile_id(name)}.webp'
+ if name == 'Payton Estrada':
+  cropped_photo = A / 'portrait-payton-estrada-v2.webp'
+  if cropped_photo.exists():
+   named_photo = cropped_photo
  if named_photo.exists():
   framing = ' style="transform-origin: 58% 19%"' if name=='Khang Nguyen Vu' else ''
   return f'<div class="profile-photo-frame"><img class="profile-headshot" src="assets/{named_photo.name}" alt="{E(name)}" loading="lazy"{framing}></div>'
