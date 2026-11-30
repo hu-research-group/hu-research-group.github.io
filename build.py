@@ -265,6 +265,7 @@ body+='<section class="section"><div class="wrap"><h2>Undergraduate researchers.
 undergrad_linkedin = {
  'Khang Nguyen Vu': 'https://www.linkedin.com/in/khangnguyenvu',
  'Anahy Gonzalez-Mata': 'https://www.linkedin.com/in/anahygmata/',
+ 'Payton Estrada': 'https://www.linkedin.com/in/payton-estrada/',
 }
 for n,i,since in ugs:
  profile_links = f'<p class="profile-links"><a href="{E(undergrad_linkedin[n])}" target="_blank" rel="noopener">LinkedIn</a></p>' if n in undergrad_linkedin else ''
