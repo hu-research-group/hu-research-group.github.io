@@ -256,6 +256,8 @@ for degree,heading,slug in [('Ph.D. student','Ph.D. Students','phd-students'),('
    urls=[('Google Scholar','https://scholar.google.com/citations?hl=en&user=3NV83-8AAAAJ')]
   elif n=='SM Nahian Al Wasi':
    urls=[('Google Scholar','https://scholar.google.com/citations?user=DW2F5K8AAAAJ&hl=en'),('LinkedIn','https://www.linkedin.com/in/sm-nahian-al-wasi')]
+  elif n=='Ashish Bhatta':
+   urls=[('LinkedIn','https://www.linkedin.com/in/ashish-bhatta-b81410327')]
   elif n=='Shazneen Chowdhury':
    urls=[('Google Scholar','https://scholar.google.com/citations?user=9opd8R4AAAAJ&hl=en&oi=ao'),('LinkedIn','https://www.linkedin.com/in/shazneenchowdhury/')]
   elif i=='rashedul-haque':
