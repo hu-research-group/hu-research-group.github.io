@@ -1,5 +1,20 @@
 [
   {
+    "id": "fall-2027-phd-position-filled",
+    "date": "2026-12-02",
+    "featured": false,
+    "title": "Fall 2027 PhD recruitment update",
+    "summary": "The Fall 2027 PhD position has been filled. Thank you to everyone who expressed interest in joining our lab!",
+    "category": "Recruitment",
+    "embeds": [
+      {
+        "url": "https://www.linkedin.com/embed/feed/update/urn:li:share:7513691936407523329?collapsed=1",
+        "height": 669
+      }
+    ],
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7513691936407523329/"
+  },
+  {
     "id": "shazneen-fci-scholarship",
     "date": "2026-11-24",
     "featured": false,
