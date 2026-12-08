@@ -269,6 +269,7 @@ for degree,heading,slug in [('Ph.D. student','Ph.D. Students','phd-students'),('
 
 body+='<section class="section"><div class="wrap"><h2>Undergraduate researchers.</h2><div class="undergrad-grid">'
 undergrad_linkedin = {
+ 'Gavin Molina-Trupiano': 'https://www.linkedin.com/in/gavin-mtrupiano/',
  'Khang Nguyen Vu': 'https://www.linkedin.com/in/khangnguyenvu',
  'Anahy Gonzalez-Mata': 'https://www.linkedin.com/in/anahygmata/',
  'Payton Estrada': 'https://www.linkedin.com/in/payton-estrada/',
