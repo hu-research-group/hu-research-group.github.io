@@ -50,6 +50,7 @@ scale_photos = [
  ('home-treatment-columns', 1200, 1600, 'Six treatment columns with blue buckets and tubing'),
  ('home-outdoor-mesocosms', 1600, 994, 'Rows of blue outdoor mesocosms with plants and tubing'),
  ('home-wetland-sampling', 1411, 1600, 'A researcher in waders holding a sampling tube among wetland plants'),
+ ('monitoring-drone-lab', 2048, 1536, 'Two researchers working on a monitoring drone indoors'),
 ]
 def photo_carousel(photos, label):
  scale_slides = ''.join(
