@@ -46,11 +46,11 @@ research=[
  ('carbon','Soil Health, Carbon Cycling, and Greenhouse Gases','How do water levels and soil management affect carbon storage and greenhouse gas emissions?','Soil organic matter · Emissions · Agricultural soils'),
  ('monitoring','Environmental Monitoring and Sensing','How can field sensors and aerial surveys reveal changes that individual samples miss?','Field sensors · Remote sensing · Environmental monitoring')]
 scale_photos = [
- ('monitoring-drone-lab', 2048, 1536, 'Two researchers working on a monitoring drone indoors'),
  ('home-water-samples', 1600, 998, 'Rows of labeled glass bottles holding water samples'),
  ('home-treatment-columns', 1200, 1600, 'Six treatment columns with blue buckets and tubing'),
  ('home-outdoor-mesocosms', 1600, 994, 'Rows of blue outdoor mesocosms with plants and tubing'),
  ('home-wetland-sampling', 1411, 1600, 'A researcher in waders holding a sampling tube among wetland plants'),
+ ('monitoring-drone-lab', 2048, 1536, 'Two researchers working on a monitoring drone indoors'),
 ]
 def photo_carousel(photos, label):
  scale_slides = ''.join(
