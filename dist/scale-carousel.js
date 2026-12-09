@@ -22,7 +22,7 @@ function schedule() {
     timer = window.setTimeout(() => {
       step(1);
       schedule();
-    }, 6000);
+    }, 1000);
   }
 }
 
