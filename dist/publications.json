@@ -2,6 +2,19 @@
   {
     "type": "journal",
     "year": "2026",
+    "title": "Beyond prediction: Turning agricultural AI into geographic decision intelligence",
+    "authors": "Fan, Y, H Qin, H He, Y Cai, Y Zhao, X Wu, X Zhang, A Wang, Z Guo, J Hu",
+    "venue": "Geography and Sustainability 100601.",
+    "journal": "Geography and Sustainability",
+    "citation": "Fan, Y, H Qin, H He, Y Cai, Y Zhao, X Wu, X Zhang, A Wang, Z Guo, J Hu. 2026. Beyond prediction: Turning agricultural AI into geographic decision intelligence. Geography and Sustainability 100601.",
+    "url": "https://doi.org/10.1016/j.geosus.2026.100601",
+    "research_areas": [
+      "monitoring"
+    ]
+  },
+  {
+    "type": "journal",
+    "year": "2026",
     "title": "Multi-Sensor Mapping of Aquatic Vegetation Using Sentinel-2, SAR–Optical Fusion and Derived Spectral and SAR Indices in South Florida",
     "authors": "Harandi, B, N Gavin, J Hu, W Zhan",
     "venue": "Remote Sensing 18: 3086.",
